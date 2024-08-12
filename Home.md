@@ -65,9 +65,9 @@ docker pull nginx
 <img width="1473" alt="Screenshot 2024-08-12 at 2 07 06 PM" src="https://github.com/user-attachments/assets/225fff31-21f2-4fd0-bd6f-2a9679df0a2a">
 
 - Create a container from image or run a image as container
-Flag : `-i` -> iteractive
-Flag : `-d` -> detached
-Flag : `-t` -> teletypewriter
+> Flag : `-i` -> iteractive\
+> Flag : `-d` -> detached\
+> Flag : `-t` -> teletypewriter
 
 ```bash
 docker run -itd <image>
