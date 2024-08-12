@@ -127,3 +127,50 @@ docker run -itd -p <host-port>:<container-port> <image>
 <img width="1512" alt="Screenshot 2024-08-12 at 3 04 21 PM" src="https://github.com/user-attachments/assets/e91ee8c2-bf21-4b73-b8b2-632a0aa8b396">
 <img width="1473" alt="Screenshot 2024-08-12 at 3 04 51 PM" src="https://github.com/user-attachments/assets/25b5ba38-a26f-4fd3-9012-51bbdb4ce51f">
 
+
+## Working with python and flask
+
+### Simple Program to learn routing
+
+#### Create a env and install dependencies
+```bash
+python3 -m venv .env
+source .env/bin/activate
+
+.\.env\Script\activate // For windows
+pip install -U pip
+pip install flask
+```
+#### app.py
+```py
+from flask import Flask
+
+app = Flask(__name__)
+
+
+@app.route("/")
+def main():
+    return "Student Detail"
+
+
+@app.route("/getdetail")
+def get_detail():
+    return "7376221CS334 - THARUN D V"
+
+
+if __name__ == "__main__":
+    app.run(debug=True)
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 3 35 36 PM" src="https://github.com/user-attachments/assets/e024f552-d491-4357-8677-19ca5e816646">
+
+#### To run flask application 
+```bash
+python3 app.py
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 3 35 52 PM" src="https://github.com/user-attachments/assets/c958f357-5ea9-4bc3-8ea1-53835675cacc">
+
+<img width="1512" alt="Screenshot 2024-08-12 at 3 32 05 PM" src="https://github.com/user-attachments/assets/035c902f-843d-404e-9d0a-f021d1969fd2">
+
+<img width="1512" alt="Screenshot 2024-08-12 at 3 31 50 PM" src="https://github.com/user-attachments/assets/9be7b1df-5496-491d-957d-5fa4016f24f4">
+<img width="1473" alt="Screenshot 2024-08-12 at 3 36 46 PM" src="https://github.com/user-attachments/assets/150709ad-9af3-4d7b-ade3-1f2bdf53ef17">
+<img width="1473" alt="Screenshot 2024-08-12 at 3 36 40 PM" src="https://github.com/user-attachments/assets/aee87b16-7e8f-44c0-9f44-33bf5e512b8e">
