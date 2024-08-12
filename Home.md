@@ -23,12 +23,12 @@ docker --help
 ```bash
 docker login
 ```
-<img width="1473" alt="Screenshot 2024-08-12 at 1 59 01 PM" src="https://github.com/user-attachments/assets/255eefb0-0094-47ee-ad2f-ed42040739bb">
 
+<img width="1473" alt="Screenshot 2024-08-12 at 2 22 24 PM" src="https://github.com/user-attachments/assets/37d92a50-2c47-4cc5-979a-04dddd54e489">
 
 
 ```bash
-docker search ngnix
+docker search <image>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 1 59 22 PM" src="https://github.com/user-attachments/assets/67aa8499-6a6e-4ad0-baf4-dbad8951aaf0">
 
@@ -57,9 +57,23 @@ docker ps
 <img width="1473" alt="Screenshot 2024-08-12 at 2 05 33 PM" src="https://github.com/user-attachments/assets/e47ec772-e31b-4775-a5b0-4fba6b84d194">
 
 - Pulling nginx container
+
 ```bash
 docker search nginx
 docker pull nginx
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 07 06 PM" src="https://github.com/user-attachments/assets/225fff31-21f2-4fd0-bd6f-2a9679df0a2a">
+
+- Create a container from image or run a image as container
+
+```bash
+docker run -itd <image>
+docker run -itd <image> --name <container_name>
+```
+
+<img width="1473" alt="Screenshot 2024-08-12 at 2 42 21 PM" src="https://github.com/user-attachments/assets/1cc49729-8312-4ef2-8b9e-9ca3f8838228">
+
+
+<img width="1473" alt="Screenshot 2024-08-12 at 2 41 08 PM" src="https://github.com/user-attachments/assets/ef2a1b7d-f391-492c-8f80-279a36b526bc">
+
 
