@@ -73,7 +73,7 @@ docker pull nginx
 ### Create a container from image or run a image as container
 > Flag : `-i` -> iteractive\
 > Flag : `-d` -> detached\
-> Flag : `-t` -> teletypewriter\
+> Flag : `-t` -> teletypewriter (`tty`)\
 > Flag : `-p` -> port mapping
 
 ```bash
