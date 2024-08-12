@@ -1,6 +1,7 @@
 # Introduction to Docker
 
 ## Basic Commands :
+![image](https://github.com/user-attachments/assets/f6292b07-5c72-412a-adc2-02ffa31477ab)
 
 ### Check version of Docker
 ```bash
@@ -55,7 +56,7 @@ docker rmi <image_name>
 <img width="1473" alt="Screenshot 2024-08-12 at 2 00 45 PM" src="https://github.com/user-attachments/assets/7ad92323-0840-42af-9062-11a55f300762">
 
 ### To View Running Container
-> Use flag : `-a` to view all container including stoped
+> Use flag : `-a` to view all container including stopped
 
 ```bash
 docker ps
@@ -174,3 +175,49 @@ python3 app.py
 <img width="1512" alt="Screenshot 2024-08-12 at 3 31 50 PM" src="https://github.com/user-attachments/assets/9be7b1df-5496-491d-957d-5fa4016f24f4">
 <img width="1473" alt="Screenshot 2024-08-12 at 3 36 46 PM" src="https://github.com/user-attachments/assets/150709ad-9af3-4d7b-ade3-1f2bdf53ef17">
 <img width="1473" alt="Screenshot 2024-08-12 at 3 36 40 PM" src="https://github.com/user-attachments/assets/aee87b16-7e8f-44c0-9f44-33bf5e512b8e">
+
+### learning to write docker file and converting above simple flask code to docker images and creating a container
+
+#### Basics of Dockerfile
+![image](https://github.com/user-attachments/assets/73461dc8-512d-44b0-84bc-0dc2933df298)
+
+#### Writing a Docker file for above flask app
+
+```Dockerfile
+FROM python:3.9-alpine
+MAINTAINER "THARUN-DV"
+WORKDIR /app
+COPY . /app
+RUN pip install --no-cache-dir -r requirements.txt
+EXPOSE 5000
+ENV FLASK_APP=app.py
+CMD ["flask" , "run", "--host","0.0.0.0"]
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 5 54 28 PM" src="https://github.com/user-attachments/assets/a06af775-9811-476c-8061-6cf7c9b3faf7">
+
+#### Building the Dockerfile
+```bash
+docker build -t <image_name> <path to Dockerfile>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 5 57 37 PM" src="https://github.com/user-attachments/assets/d28be83c-caa0-40bc-8064-acc439a512a4">
+<img width="1473" alt="Screenshot 2024-08-12 at 5 58 09 PM" src="https://github.com/user-attachments/assets/6b4280a3-5708-48cc-a479-f387697c0867">
+
+#### Create a container using the above image
+
+```bash
+docker run -itd -p 80:5000 <image_name>
+```
+
+<img width="1473" alt="Screenshot 2024-08-12 at 5 59 37 PM" src="https://github.com/user-attachments/assets/e267fc40-0066-4362-85b2-17081d35ce59">
+<img width="1473" alt="Screenshot 2024-08-12 at 6 00 08 PM" src="https://github.com/user-attachments/assets/72187c76-4d40-44a9-9d25-97b790d07e18">
+<img width="1473" alt="Screenshot 2024-08-12 at 6 00 01 PM" src="https://github.com/user-attachments/assets/274b330f-19f6-47da-896a-de2e371e3ea8">
+
+#### Pushing the image to registry ( `hub.docker.com` )
+
+```bash
+docker push <image_name>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 6 05 50 PM" src="https://github.com/user-attachments/assets/841bc606-83c5-4ac5-84ec-9d2be63b9c75">
+
+<img width="1473" alt="Screenshot 2024-08-12 at 6 06 25 PM" src="https://github.com/user-attachments/assets/ea78bdde-ec2b-49f5-b70f-9b12136701f8">
+
