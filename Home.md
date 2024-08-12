@@ -65,6 +65,9 @@ docker pull nginx
 <img width="1473" alt="Screenshot 2024-08-12 at 2 07 06 PM" src="https://github.com/user-attachments/assets/225fff31-21f2-4fd0-bd6f-2a9679df0a2a">
 
 - Create a container from image or run a image as container
+Flag : `-i` -> iteractive
+Flag : `-d` -> detached
+Flag : `-t` -> teletypewriter
 
 ```bash
 docker run -itd <image>
@@ -76,4 +79,35 @@ docker run -itd <image> --name <container_name>
 
 <img width="1473" alt="Screenshot 2024-08-12 at 2 41 08 PM" src="https://github.com/user-attachments/assets/ef2a1b7d-f391-492c-8f80-279a36b526bc">
 
+- To Stop a running Container
+
+```bash
+docker stop <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 2 47 42 PM" src="https://github.com/user-attachments/assets/ff59ae4f-911f-4eef-bda7-6c152eea8f3b">
+<img width="1473" alt="Screenshot 2024-08-12 at 2 47 59 PM" src="https://github.com/user-attachments/assets/724ea4d1-d924-4bab-bc28-1fbf7edc066e">
+
+- To Restart a Container
+```bash
+docker restart <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 2 48 19 PM" src="https://github.com/user-attachments/assets/9b48d575-621b-4a78-8f77-1c618cd7a439">
+
+- To Start a Container
+```bash
+docker start <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 2 48 47 PM" src="https://github.com/user-attachments/assets/dfaa31be-a8fa-4c96-a219-e7f02928ee08">
+
+- To remove a container
+```bash
+docker rm <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 2 50 09 PM" src="https://github.com/user-attachments/assets/ca3e0769-ad99-474a-a969-ab42f65da8c4">
+
+- To View a log of container
+```bash
+docker logs <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 2 51 17 PM" src="https://github.com/user-attachments/assets/94625dc8-1024-41d7-85f1-2d2839a52410">
 
