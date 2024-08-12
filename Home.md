@@ -2,61 +2,67 @@
 
 ## Basic Commands :
 
+### Check version of Docker
 ```bash
 docker version
 ```
 
 <img width="1473" alt="Screenshot 2024-08-12 at 1 56 59 PM" src="https://github.com/user-attachments/assets/7f4d98b9-dd36-4a32-b08d-045d5af5318c">
 
+### Display system-wide information 
 ```bash
 docker info
 ```
 
 <img width="1473" alt="Screenshot 2024-08-12 at 1 57 35 PM" src="https://github.com/user-attachments/assets/cd99ad50-4f37-43b4-8e9c-82490cf2f466">
 
+### Docker Help
 ```bash
 docker --help
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 1 58 42 PM" src="https://github.com/user-attachments/assets/ea62e101-6166-4676-ae96-601630f41b59">
 
-
+### To login to Hub.docker.com ( Docker Registry )
 ```bash
 docker login
 ```
 
 <img width="1473" alt="Screenshot 2024-08-12 at 2 22 24 PM" src="https://github.com/user-attachments/assets/37d92a50-2c47-4cc5-979a-04dddd54e489">
 
-
+### To search a image in Registry ( `hub.docker.com` )
 ```bash
 docker search <image>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 1 59 22 PM" src="https://github.com/user-attachments/assets/67aa8499-6a6e-4ad0-baf4-dbad8951aaf0">
 
-
+### To Pull a image from Registry ( `hub.docker.com` )
 ```bash
 docker pull <images>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 1 59 46 PM" src="https://github.com/user-attachments/assets/e388c026-290e-449c-ae4e-20b3798846bb">
 
-
+### To list all the images in our system
 ```bash
 docker images
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 00 22 PM" src="https://github.com/user-attachments/assets/cd1d0fff-1653-4967-9d4a-543a6e81c744">
 
 
-
+### To Remove a Image 
 ```bash
 docker rmi <image_name>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 00 45 PM" src="https://github.com/user-attachments/assets/7ad92323-0840-42af-9062-11a55f300762">
+
+### To View Running Container
+> Use flag : `-a` to view all container including stoped
 
 ```bash
 docker ps
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 05 33 PM" src="https://github.com/user-attachments/assets/e47ec772-e31b-4775-a5b0-4fba6b84d194">
 
-- Pulling nginx container
+### Pulling nginx container
 
 ```bash
 docker search nginx
@@ -64,7 +70,7 @@ docker pull nginx
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 07 06 PM" src="https://github.com/user-attachments/assets/225fff31-21f2-4fd0-bd6f-2a9679df0a2a">
 
-- Create a container from image or run a image as container
+### Create a container from image or run a image as container
 > Flag : `-i` -> iteractive\
 > Flag : `-d` -> detached\
 > Flag : `-t` -> teletypewriter\
@@ -80,7 +86,7 @@ docker run -itd <image> --name <container_name>
 
 <img width="1473" alt="Screenshot 2024-08-12 at 2 41 08 PM" src="https://github.com/user-attachments/assets/ef2a1b7d-f391-492c-8f80-279a36b526bc">
 
-- To Stop a running Container
+### To Stop a running Container
 
 ```bash
 docker stop <container-id>
@@ -88,25 +94,25 @@ docker stop <container-id>
 <img width="1473" alt="Screenshot 2024-08-12 at 2 47 42 PM" src="https://github.com/user-attachments/assets/ff59ae4f-911f-4eef-bda7-6c152eea8f3b">
 <img width="1473" alt="Screenshot 2024-08-12 at 2 47 59 PM" src="https://github.com/user-attachments/assets/724ea4d1-d924-4bab-bc28-1fbf7edc066e">
 
-- To Restart a Container
+### To Restart a Container
 ```bash
 docker restart <container-id>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 48 19 PM" src="https://github.com/user-attachments/assets/9b48d575-621b-4a78-8f77-1c618cd7a439">
 
-- To Start a Container
+### To Start a Container
 ```bash
 docker start <container-id>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 48 47 PM" src="https://github.com/user-attachments/assets/dfaa31be-a8fa-4c96-a219-e7f02928ee08">
 
-- To remove a container
+### To remove a container
 ```bash
 docker rm <container-id>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 50 09 PM" src="https://github.com/user-attachments/assets/ca3e0769-ad99-474a-a969-ab42f65da8c4">
 
-- To View a log of container
+### To View a log of container
 ```bash
 docker logs <container-id>
 ```
