@@ -67,7 +67,8 @@ docker pull nginx
 - Create a container from image or run a image as container
 > Flag : `-i` -> iteractive\
 > Flag : `-d` -> detached\
-> Flag : `-t` -> teletypewriter
+> Flag : `-t` -> teletypewriter\
+> Flag : `-p` -> port mapping
 
 ```bash
 docker run -itd <image>
@@ -110,4 +111,13 @@ docker rm <container-id>
 docker logs <container-id>
 ```
 <img width="1473" alt="Screenshot 2024-08-12 at 2 51 17 PM" src="https://github.com/user-attachments/assets/94625dc8-1024-41d7-85f1-2d2839a52410">
+
+### Port Mapping in Docker Container with system
+
+```bash
+docker run -itd -p <host-port>:<container-port> <image> 
+```
+<img width="1473" alt="Screenshot 2024-08-12 at 3 01 38 PM" src="https://github.com/user-attachments/assets/86b9dbd0-d8b5-4fee-b683-ef41796cb423">
+<img width="1512" alt="Screenshot 2024-08-12 at 3 04 21 PM" src="https://github.com/user-attachments/assets/e91ee8c2-bf21-4b73-b8b2-632a0aa8b396">
+<img width="1473" alt="Screenshot 2024-08-12 at 3 04 51 PM" src="https://github.com/user-attachments/assets/25b5ba38-a26f-4fd3-9012-51bbdb4ce51f">
 
