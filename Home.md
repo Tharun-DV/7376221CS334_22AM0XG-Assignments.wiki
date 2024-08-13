@@ -295,6 +295,8 @@ docker run -itd -p 80:5000 m1ndb3nd3r/flask-hello
 
 ## Docker Compose 
 [[https://www.programonaut.com/wp-content/uploads/2021/07/docker-compose-cheat-sheet.pdf]]
+<img width="573" alt="Screenshot 2024-08-13 at 2 38 20 PM" src="https://github.com/user-attachments/assets/b52d74cf-34d0-43a4-b53e-1edc2769abc3">
+<img width="590" alt="Screenshot 2024-08-13 at 2 38 53 PM" src="https://github.com/user-attachments/assets/427dbd48-0acf-4500-9804-b80b1b05ed51">
 
 ### Check docker compose version
 ```bash
@@ -350,3 +352,11 @@ docker compose log
 
 ### Docker compose restart 
 <img width="1473" alt="Screenshot 2024-08-13 at 2 34 01 PM" src="https://github.com/user-attachments/assets/b45ef411-6a31-4be1-8494-5a70dfd86cfb">
+
+### Stop and remove containers, networks
+
+```bash
+docker compose down
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 2 40 27 PM" src="https://github.com/user-attachments/assets/78b52f97-2646-4dd9-9b51-78202b4c8068">
+
