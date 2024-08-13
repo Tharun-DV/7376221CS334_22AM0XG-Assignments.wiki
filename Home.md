@@ -127,7 +127,9 @@ docker run -itd -p <host-port>:<container-port> <image>
 <img width="1473" alt="Screenshot 2024-08-12 at 3 01 38 PM" src="https://github.com/user-attachments/assets/86b9dbd0-d8b5-4fee-b683-ef41796cb423">
 <img width="1512" alt="Screenshot 2024-08-12 at 3 04 21 PM" src="https://github.com/user-attachments/assets/e91ee8c2-bf21-4b73-b8b2-632a0aa8b396">
 <img width="1473" alt="Screenshot 2024-08-12 at 3 04 51 PM" src="https://github.com/user-attachments/assets/25b5ba38-a26f-4fd3-9012-51bbdb4ce51f">
+
 ### To inspect a docker image
+
 ```bash
 docker inspect <image name>
 ```
@@ -270,3 +272,23 @@ docker push <image_name>
 
 <img width="1473" alt="Screenshot 2024-08-12 at 6 06 25 PM" src="https://github.com/user-attachments/assets/ea78bdde-ec2b-49f5-b70f-9b12136701f8">
 
+## Testing Other docker images : 
+
+### Pulling a Docker images 
+```bash
+docker pull m1ndb3nd3r/flask-hello
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 48 57 AM" src="https://github.com/user-attachments/assets/c923ab5a-eed4-4db6-bc1b-a5f207eedf6c">
+
+
+### create a container exposing host post 80 and container 3000
+
+- since I use arm based machine cannot pull and run x86 or x64 based images so pulled my own image and executed
+```bash
+docker run -itd -p 80:3000 m1ndb3nd3r/flask-hello
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 11 00 57 AM" src="https://github.com/user-attachments/assets/c2bdd632-e39c-401d-905a-1887028778d1">
+<img width="1473" alt="Screenshot 2024-08-13 at 11 01 57 AM" src="https://github.com/user-attachments/assets/d3461d05-0696-4fc6-a618-870bee3511ab">
+<img width="1473" alt="Screenshot 2024-08-13 at 11 02 11 AM" src="https://github.com/user-attachments/assets/e590d924-eb15-40b7-affa-1d9475855c69">
+
+- Flask application executed successfully
