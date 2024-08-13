@@ -292,3 +292,61 @@ docker run -itd -p 80:5000 m1ndb3nd3r/flask-hello
 <img width="1473" alt="Screenshot 2024-08-13 at 11 02 11 AM" src="https://github.com/user-attachments/assets/e590d924-eb15-40b7-affa-1d9475855c69">
 
 - Flask application executed successfully
+
+## Docker Compose 
+[[https://www.programonaut.com/wp-content/uploads/2021/07/docker-compose-cheat-sheet.pdf]]
+
+### Check docker compose version
+```bash
+docker compose version
+```
+
+<img width="1473" alt="Screenshot 2024-08-13 at 2 26 25 PM" src="https://github.com/user-attachments/assets/54faaab7-6b98-4391-af46-c9eff5249a8b">
+
+### Creating a docker compose file 
+```yml
+version: "3"
+services:
+  nginx:
+    image: "nginx:latest"
+    container_name: nginx_container
+    restart: always
+    ports:
+      - "7777:80"
+  httpd:
+    image: "httpd:latest"
+    container_name: httpd_container
+    restart: always
+    ports:
+      - "8888:80"
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 2 25 05 PM" src="https://github.com/user-attachments/assets/fdcb13b8-ee07-4b8d-9ce5-2f96288074f5">
+
+### Create and start containers
+
+```bash
+docker compose up
+```
+> use flag `-d` to run in background
+<img width="1473" alt="Screenshot 2024-08-13 at 2 29 28 PM" src="https://github.com/user-attachments/assets/e27508cc-abea-4f12-b237-c121af1ad5e2">
+
+### To list compose containers
+```bash
+docker compose ps
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 2 30 26 PM" src="https://github.com/user-attachments/assets/7d3139ef-97cf-4d0e-9386-ed1bb73eae22">
+
+### To stop compose containers
+```bash
+docker compose stop 
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 2 32 28 PM" src="https://github.com/user-attachments/assets/4d1a8365-4f77-4dc9-bf3b-fa16bf38bbbb">
+
+### docker compose log
+```bash
+docker compose log
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 2 33 25 PM" src="https://github.com/user-attachments/assets/f9915aa8-2eec-4d46-9f2a-b5139b1f432a">
+
+### Docker compose restart 
+<img width="1473" alt="Screenshot 2024-08-13 at 2 34 01 PM" src="https://github.com/user-attachments/assets/b45ef411-6a31-4be1-8494-5a70dfd86cfb">
