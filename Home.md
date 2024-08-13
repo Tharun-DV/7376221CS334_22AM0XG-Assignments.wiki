@@ -346,7 +346,7 @@ docker compose stop
 
 ### docker compose log
 ```bash
-docker compose log
+docker compose logs
 ```
 <img width="1473" alt="Screenshot 2024-08-13 at 2 33 25 PM" src="https://github.com/user-attachments/assets/f9915aa8-2eec-4d46-9f2a-b5139b1f432a">
 
@@ -359,4 +359,5 @@ docker compose log
 docker compose down
 ```
 <img width="1473" alt="Screenshot 2024-08-13 at 2 40 27 PM" src="https://github.com/user-attachments/assets/78b52f97-2646-4dd9-9b51-78202b4c8068">
+
 
