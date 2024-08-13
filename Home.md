@@ -285,7 +285,7 @@ docker pull m1ndb3nd3r/flask-hello
 
 - since I use arm based machine cannot pull and run x86 or x64 based images so pulled my own image and executed
 ```bash
-docker run -itd -p 80:3000 m1ndb3nd3r/flask-hello
+docker run -itd -p 80:5000 m1ndb3nd3r/flask-hello
 ```
 <img width="1473" alt="Screenshot 2024-08-13 at 11 00 57 AM" src="https://github.com/user-attachments/assets/c2bdd632-e39c-401d-905a-1887028778d1">
 <img width="1473" alt="Screenshot 2024-08-13 at 11 01 57 AM" src="https://github.com/user-attachments/assets/d3461d05-0696-4fc6-a618-870bee3511ab">
