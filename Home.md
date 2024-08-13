@@ -127,7 +127,56 @@ docker run -itd -p <host-port>:<container-port> <image>
 <img width="1473" alt="Screenshot 2024-08-12 at 3 01 38 PM" src="https://github.com/user-attachments/assets/86b9dbd0-d8b5-4fee-b683-ef41796cb423">
 <img width="1512" alt="Screenshot 2024-08-12 at 3 04 21 PM" src="https://github.com/user-attachments/assets/e91ee8c2-bf21-4b73-b8b2-632a0aa8b396">
 <img width="1473" alt="Screenshot 2024-08-12 at 3 04 51 PM" src="https://github.com/user-attachments/assets/25b5ba38-a26f-4fd3-9012-51bbdb4ce51f">
+### To inspect a docker image
+```bash
+docker inspect <image name>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 19 06 AM" src="https://github.com/user-attachments/assets/1e2e15e2-3555-4256-a965-aff3093cdd73">
 
+### To save a image as tar file
+```bash
+docker save -o <tar file name> <image name>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 20 35 AM" src="https://github.com/user-attachments/assets/74948de3-5741-47a4-9c36-e404d9779267">
+
+### To unzip or load unzipped file
+```bash
+docker load -i <Tar file name>
+```
+
+<img width="1473" alt="Screenshot 2024-08-13 at 10 22 21 AM" src="https://github.com/user-attachments/assets/ae25db22-8fa4-4f12-93f2-76980d4377c0">
+
+### To execute a container
+```bash
+docker exec -it <Container-ID> /bin/bash
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 28 22 AM" src="https://github.com/user-attachments/assets/1fe4a5a2-a6d5-4217-b393-bab93e082a23">
+
+### To rename a Container
+```bash
+docker rename <old_name> <new_name>
+```
+
+<img width="1473" alt="Screenshot 2024-08-13 at 10 35 34 AM" src="https://github.com/user-attachments/assets/3da7950b-7fe7-4588-aec0-d5b55bfaf499">
+
+### To view history of image
+```bash
+docker history <image name>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 36 26 AM" src="https://github.com/user-attachments/assets/011dd628-e40e-4877-9520-25c21e034884">
+
+
+### System prune ( remove everything )
+```bash
+docker system prune
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 33 04 AM" src="https://github.com/user-attachments/assets/919d41d8-9826-4596-a7ef-6b0e6be45254">
+
+### logout from hub.docker.com
+```bash
+docker logout
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 10 34 11 AM" src="https://github.com/user-attachments/assets/91e1da4b-4f8a-4135-95a3-dea676bf1a3c">
 
 ## Working with python and flask
 
