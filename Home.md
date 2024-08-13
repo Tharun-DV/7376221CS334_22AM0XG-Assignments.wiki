@@ -360,4 +360,82 @@ docker compose down
 ```
 <img width="1473" alt="Screenshot 2024-08-13 at 2 40 27 PM" src="https://github.com/user-attachments/assets/78b52f97-2646-4dd9-9b51-78202b4c8068">
 
+## Dockerize a simple application
+
+### Sample Ml app. (iris data classification using random forest classification algorithm )
+```py
+from sklearn import datasets
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import accuracy_score
+import joblib
+
+# Load dataset
+iris = datasets.load_iris()
+X = iris.data
+y = iris.target
+
+# Split dataset into training set and test set
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3)
+
+# Create a Gaussian Classifier
+clf = RandomForestClassifier()
+
+# Train the model using the training sets
+clf.fit(X_train, y_train)
+
+# Predict the response for test dataset
+y_pred = clf.predict(X_test)
+
+# Model Accuracy, how often is the classifier correct?
+print(f"Accuracy: {accuracy_score(y_test, y_pred)}")
+
+# Save the trained model
+joblib.dump(clf, 'iris_model.pkl')
+print("Model saved!")
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 37 56 PM" src="https://github.com/user-attachments/assets/94c95c56-eb41-492a-9eb7-d61138b81adf">
+
+
+### Creating a dockerfile for it
+```bash
+FROM python:3.9-slim
+MAINTAINER "THARUN D V"
+WORKDIR /app 
+COPY . /app 
+RUN pip install --no-cache-dir -r requirements.txt
+
+CMD ["python3","app.py"]
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 37 24 PM" src="https://github.com/user-attachments/assets/68b62e44-4f9d-498f-8efd-65da6b737e4a">
+
+### Build docker file
+```bash
+docker build -t <image_name> <path_to_dockerfile>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 36 57 PM" src="https://github.com/user-attachments/assets/443aeaf7-6e20-4edf-9ce0-788133743cba">
+
+### login to docker registery
+```bash
+docker login
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 40 04 PM" src="https://github.com/user-attachments/assets/9c984749-a638-45ab-9e04-78fbcc986a14">
+
+### Push docker image to hub.docker.com
+```bash
+docker push <image_name>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 40 51 PM" src="https://github.com/user-attachments/assets/ce4c959c-2189-4e7c-ae81-6b0dd7c31ef9">
+
+### create a container using the builded image
+```bash
+docker run -itd <imagename>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 43 00 PM" src="https://github.com/user-attachments/assets/ae72fc7d-4c0f-4bc4-b205-abe546fc2263">
+
+### view output using logs
+```bash
+docker logs <container-id>
+```
+<img width="1473" alt="Screenshot 2024-08-13 at 3 44 06 PM" src="https://github.com/user-attachments/assets/d7bd67b2-f0b7-4fff-8333-21c8f7e3763c">
 
